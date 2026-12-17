@@ -67,9 +67,3 @@ AI/ML Engineer with **1.6+ years of hands-on experience** designing and deployin
 | **[query-spark-search-magic](https://github.com/yash171102/query-spark-search-magic)** | TypeScript | Interactive search interface and query project. |
 
 ---
-
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yash171102&show_icons=true&theme=default&hide_border=true" alt="yash171102 GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yash171102&layout=compact&hide_border=true" alt="Top Languages" />
-</p>
