@@ -16,7 +16,7 @@
 ---
 
 ### 👨‍💻 About Me
-AI/ML Engineer with **1.6+ years of hands-on experience** designing and deploying production-grade Generative AI systems, RAG pipelines, and multi-agent orchestration frameworks. I focus on turning complex business and product requirements into scalable ML and LLM-powered solutions.
+AI/ML Engineer with **1.9+ years of hands-on experience** designing and deploying production-grade Generative AI systems, RAG pipelines, and multi-agent orchestration frameworks. I focus on turning complex business and product requirements into scalable ML and LLM-powered solutions.
 
 - 💼 **Currently / Recently:** Software Engineer - Gen AI at **Teleport (AirAsia)** (Gurugram, India)
 - 🔬 **Core Focus:** Knowledge Graphs (MCP), RAG optimization, LangGraph multi-agent workflows, and AI observability
